@@ -1,0 +1,150 @@
+/* Configurações Gerais */
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f2f5; /* Fundo cinza bem claro */
+    color: #1a202c;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Cabeçalho com Verde Esmeralda Escuro */
+header {
+    background-color: #065f46; /* Emerald 800 */
+    color: white;
+    padding: 20px 0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    margin: 0 0 15px 25px;
+    font-size: 26px;
+    letter-spacing: 1px;
+}
+
+header nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 0 25px;
+    display: flex;
+    gap: 25px;
+}
+
+header nav a {
+    color: #a7f3d0; /* Verde clarinho para os links */
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+header nav a:hover {
+    color: white;
+}
+
+/* Cards da Home */
+.card-container {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    padding: 25px;
+    width: 300px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    border-top: 6px solid #10b981; /* Detalhe em verde no topo */
+}
+
+.card h3 {
+    color: #064e3b;
+    margin-top: 0;
+}
+
+/* Botões Personalizados */
+.btn {
+    display: block;
+    text-align: center;
+    padding: 12px;
+    margin-top: 10px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    color: white;
+    transition: transform 0.2s, background 0.3s;
+}
+
+.btn:active { transform: scale(0.98); }
+
+.btn-blue { background-color: #0ea5e9; } /* Azul oceano para "Ver" */
+.btn-green { background-color: #10b981; } /* Verde para "Cadastrar" */
+.btn-secondary { background-color: #64748b; } /* Cinza para "Voltar" */
+
+.btn-blue:hover { background-color: #0284c7; }
+.btn-green:hover { background-color: #059669; }
+
+/* Tabelas Estilizadas */
+table {
+    width: 100%;
+    background: white;
+    border-collapse: collapse;
+    margin-top: 25px;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+table th {
+    background-color: #f8fafc;
+    color: #475569;
+    padding: 15px;
+    text-align: left;
+    border-bottom: 2px solid #e2e8f0;
+}
+
+table td {
+    padding: 15px;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+table tr:hover {
+    background-color: #f8fafc;
+}
+
+/* Formulários */
+.form-container {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #334155;
+}
+
+.form-group input, .form-group select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    box-sizing: border-box; /* Garante que o padding não quebre a largura */
+}
+
+.back-link {
+    display: inline-block;
+    margin-bottom: 20px;
+    color: #10b981;
+    text-decoration: none;
+    font-weight: bold;
+}
